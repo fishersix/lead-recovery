@@ -1,0 +1,21 @@
+# Netlify-compatible deployment configuration (no Docker required)
+# Static frontend builds to dist/; server-side API runs via Express in server.ts
+# or can be wrapped via a Netlify Function adapter during production deployment.
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/api/:splat"
+  status = 200
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

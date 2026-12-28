@@ -1,0 +1,6 @@
+{
+  "name": "Lead Recovery System",
+  "description": "Multi-tenant SaaS MVP that helps small service businesses recover revenue from unanswered calls through consent-aware response workflows, AI-assisted qualification, and actionable lead management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
